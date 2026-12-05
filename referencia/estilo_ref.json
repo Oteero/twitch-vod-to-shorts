@@ -1,0 +1,31 @@
+{
+  "channelHandle": "joseov22",
+  "resolution": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60
+  },
+  "webcamPanelHeight": 806,
+  "webcamCrop": {
+    "x": 50,
+    "y": 458,
+    "width": 292,
+    "height": 292,
+    "sourceWidth": 1920,
+    "sourceHeight": 1080,
+    "alignX": 0.5,
+    "alignY": 0.25
+  },
+  "webcamBorderCheck": {
+    "xMin": 46,
+    "xMax": 345,
+    "yMin": 454,
+    "yMax": 753
+  },
+  "gameplayPosition": "56% 50%",
+  "badges": [
+    "twitch",
+    "tiktok",
+    "youtube"
+  ]
+}
